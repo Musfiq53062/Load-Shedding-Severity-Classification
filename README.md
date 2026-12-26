@@ -4,6 +4,8 @@
 
 Research implementation for three-class regional load-shedding severity classification using supply-side constraints, temporal features and ensemble learning.
 
+[View research on AIUB Student Research Portal](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html)
+
 ## Research objectives
 
 1. Classify regional load shedding as no, low or high severity.
@@ -70,4 +72,4 @@ The original experiment uses a stratified random region-day split, not a chronol
 
 ## Research reference
 
-*Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh*, I-COStE 2026. Repository maintained by Md. Musfiqur Rahman. Cite the formal paper when using this work; publication DOI is not verified here.
+*Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh*, I-COStE 2026. Repository maintained by Md. Musfiqur Rahman. See the [AIUB research listing](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html). Cite the formal paper when using this work; publication DOI is not verified here.
