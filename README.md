@@ -31,14 +31,16 @@ The notebook uses region-specific medians of positive load-shedding values to di
 
 Dataset: *Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)*. The original notebook expects `updated_dataset_2019_2026.xlsx`. [Kaggle dataset](https://www.kaggle.com/datasets/musfiqurrahman11759/multi-year-electricity-dataset). The data are not bundled here.
 
+**Published dataset:** [Mendeley Data](https://data.mendeley.com/datasets/yp5y4thtfm) — Md. Ramim Islam and Md. Musfiqur Rahman (2026), CC BY 4.0. The original 2019–2024 dataset is available at [DOI: 10.17632/x7r7wdb39k.1](https://doi.org/10.17632/x7r7wdb39k.1).
+
 ## Recorded experimental results
 
 | Metric | Voting ensemble |
 |---|---:|
 | Accuracy | 92.24% |
 | Macro-F1 | 0.7766 |
-| Macro ROC-AUC | 0.972 |
-| Macro average precision | 0.818 |
+| Macro ROC-AUC | 0.9715 |
+| Macro average precision | 0.8183 |
 
 ![Model comparison](figures/model_comparison.svg)
 
@@ -72,4 +74,10 @@ The original experiment uses a stratified random region-day split, not a chronol
 
 ## Research reference
 
-*Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh*, I-COStE 2026. Repository maintained by Md. Musfiqur Rahman. See the [AIUB research listing](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html). Cite the formal paper when using this work; publication DOI is not verified here.
+*Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh*, I-COStE 2026. 
+
+**Student authors:** Md. Musfiqur Rahman, Md. Ramim Islam, Mahmudur Rahman Mitul, and Tawfiqul Hasan.
+
+**Supervisors:** Sultanul Arifeen Hamim and Muhammad Firoz Mridha.
+
+Repository maintained by Md. Musfiqur Rahman. See the [AIUB research listing](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html). Cite the formal paper when using this work; publication DOI is not verified here.
