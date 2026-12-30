@@ -81,3 +81,9 @@ The original experiment uses a stratified random region-day split, not a chronol
 **Supervisors:** Sultanul Arifeen Hamim and Muhammad Firoz Mridha.
 
 Repository maintained by Md. Musfiqur Rahman. See the [AIUB research listing](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html). Cite the formal paper when using this work; publication DOI is not verified here.
+
+## License
+
+The original source code written by Md. Musfiqur Rahman in `notebooks/load_shedding_severity.ipynb`, and the author-owned dependency specification in `requirements.txt`, are available under the [MIT License](LICENSE). This grant applies only to the author's code, not to the paper, its co-authors' contributions, notebook outputs, figures, reported results, or third-party software.
+
+The separately published electricity dataset remains under its existing [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/) and must be cited according to its own terms. Please also cite the research publication when using the implementation.
