@@ -29,9 +29,9 @@ The notebook uses region-specific medians of positive load-shedding values to di
 | Region-day samples | 21,780 |
 | Training / test samples | 17,424 / 4,356 |
 
-Dataset: *Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)*. The original notebook expects `updated_dataset_2019_2026.xlsx`. [Kaggle dataset](https://www.kaggle.com/datasets/musfiqurrahman11759/multi-year-electricity-dataset). The data are not bundled here.
+Dataset: *Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)*. The notebook expects `updated_dataset_2019_2026.xlsx`. The data are not bundled here; see [dataset setup](data/README.md) for notebook input instructions.
 
-**Published dataset:** [Mendeley Data](https://data.mendeley.com/datasets/yp5y4thtfm) — Md. Ramim Islam and Md. Musfiqur Rahman (2026), CC BY 4.0. The original 2019–2024 dataset is available at [DOI: 10.17632/x7r7wdb39k.1](https://doi.org/10.17632/x7r7wdb39k.1).
+**Published dataset:** [Mendeley Data DOI: 10.17632/yp5y4thtfm.1](https://doi.org/10.17632/yp5y4thtfm.1) — Md. Musfiqur Rahman and Md Ramim Islam (2026), CC BY 4.0. Additional records were collected from the [Bangladesh Power Development Board (BPDB) Daily Generation Archive](https://misc.bpdb.gov.bd/daily-generation-archive). Full source attribution and reproduction details are documented in the published dataset record.
 
 ## Recorded experimental results
 

@@ -4,8 +4,7 @@ Download the workbook from the [Kaggle dataset](https://www.kaggle.com/datasets/
 
 ## Published dataset and provenance
 
-- [Extended Bangladesh Electricity Dataset (2019–2026), Mendeley Data](https://data.mendeley.com/datasets/yp5y4thtfm) — Md. Ramim Islam and Md. Musfiqur Rahman, CC BY 4.0.
-- [Original 2019–2024 dataset](https://doi.org/10.17632/x7r7wdb39k.1).
-- [BPDB daily generation archive](https://misc.bpdb.gov.bd/daily-generation-archive).
+- [Extended Bangladesh Electricity Dataset (2019–2026), Mendeley Data DOI: 10.17632/yp5y4thtfm.1](https://doi.org/10.17632/yp5y4thtfm.1) — Md. Musfiqur Rahman and Md Ramim Islam, CC BY 4.0.
+- [Bangladesh Power Development Board (BPDB) Daily Generation Archive](https://misc.bpdb.gov.bd/daily-generation-archive).
 
-The dataset license does not establish a license for the repository's software.
+Full source attribution, licensing, and reproduction steps are provided in the published Mendeley Data record. The dataset license does not establish a license for the repository's software.
